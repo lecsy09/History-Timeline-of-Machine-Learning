@@ -1,0 +1,149 @@
+{
+    "title": {
+        "media": {
+            "url": "https://miro.medium.com/v2/resize:fit:1400/1*8mG66fHMD_DT677XZaSPvA.jpeg",
+            "caption": "Tracing the History of Machine Learning.",
+            "credit": "Keith D. Foote, Dataversity"
+        },
+        "text": {
+            "headline": "Machine Learning<br/>1949 to Present",
+            "text": "<p>Today, many businesses consider machine learning to be an essential component of modern research and business. Through the application of neural network models and techniques, it helps computer systems perform better over time. Using sample data, sometimes referred to as training data, machine learning algorithms automatically create a mathematical model to make judgments without being explicitly taught to do so.</p>"
+        }
+    },
+    "events": [
+        {
+            "media": {
+                "url": "https://labelyourdata.com/img/article-illustrations/history-ml/Donald-Hebb-The-Organization-of-Behavior.jpg",
+                "caption": "“When one cell repeatedly assists in firing another, the axon of the first cell develops synaptic knobs (or enlarges them if they already exist) in contact with the soma of the second cell.” - Hebb.",
+                "credit": "Karyna Naminas, Label Your Data"
+            },
+            "start_date": { "year": "1949" },
+            "text": {
+                "headline": "Based on a Model of Brain Cell Interaction",
+                "text": "<p>In 1949, psychologist Donald Hebb published a book called <i>The Organization of Behavior</i> which described a model of brain cell interaction that would later be used to develop neural networks. Hebb's theory was that when one cell repeatedly assists in firing another, the axon of the first cell develops synaptic knobs in contact with the soma of the second cell.</p>"
+            }
+        },
+        {
+            "media": {
+                "url": "https://aitificial.blog/wp-content/uploads/2024/02/Arthur-Samuel-Checkers-playing-Program.jpg",
+                "caption": "A 1950s picture of a checkers game between Arthur Samuel and a computer.",
+                "credit": "Carlos Mascareno"
+            },
+            "start_date": { "year": "1952" },
+            "text": {
+                "headline": "Arthur Samuel Coins 'Machine Learning'",
+                "text": "<p>IBM's Arthur Samuel developed a checkers-playing program in the 1950s that included methods such as the minimax strategy and alpha-beta pruning. He introduced rote learning, which allowed the program to recall previous positions and results. In 1952, Samuel coined the term <i>machine learning</i>, a turning point in AI history.</p>"
+            }
+        },
+        {
+            "media": {
+                "url": "https://www.researchgate.net/profile/Nival-Kolambage/publication/345813508/figure/fig2/AS:1066355805650944@1631250444039/Frank-Rosenblatt-with-his-Mark-I-perceptronleft-and-a-graphical-representation-of.jpg",
+                "caption": "1957: Frank Rosenblatt’s Perceptron — the first neuro-computer sparks early hope for machine vision, but its limitations stall neural network progress for decades.",
+                "credit": "Nival Chamara Kolambage, ResearchGate"
+            },
+            "start_date": { "year": "1957" },
+            "text": {
+                "headline": "The Perceptron",
+                "text": "<p>In 1957, Frank Rosenblatt at Cornell Aeronautical Laboratory developed the perceptron, combining Hebb’s brain-cell interaction model with Samuel’s ML principles. Implemented in the Mark 1 perceptron for image recognition, it was the first neuro-computer. However, its inability to recognize complex patterns, like faces, stalled neural network research until the 1990s.</p>"
+            }
+        },
+        {
+            "media": {
+                "url": "https://cdn.educba.com/academy/wp-content/uploads/2020/01/Nearest-Neighbors-Algorithm.jpg",
+                "caption": "An early innovation in pattern recognition and route optimization, the Nearest Neighbor Algorithm laid the foundation for solving the traveling salesperson problem.",
+                "credit": "Priya Pedamkar, EDUCBA"
+            },
+            "start_date": { "year": "1967" },
+            "text": {
+                "headline": "The Nearest Neighbor Algorithm",
+                "text": "<p>In 1967, Thomas Cover and Peter Hart introduced the nearest neighbor algorithm, a simple yet powerful classification method. It works by assigning a label based on the closest training example in the feature space, paving the way for pattern recognition and route optimization.</p>"
+            }
+        },
+        {
+            "media": {
+                "url": "https://miro.medium.com/0*YbFawPb-WZCS48Lz.png",
+                "caption": "Paul Werbos introduces Backpropagation — a method for training neural networks by adjusting weights, revolutionizing pattern recognition and predictive accuracy.",
+                "credit": "Stephen Kamau, Medium"
+            },
+            "start_date": { "year": "1974" },
+            "text": {
+                "headline": "The Backpropagation Algorithm",
+                "text": "<p>Backpropagation, designed to improve pattern recognition in neural networks, adjusts model weights to boost accuracy. Its theoretical foundation was laid by Paul Werbos in his 1974 dissertation, later included in <i>The Roots of Backpropagation</i>.</p>"
+            }
+        },
+        {
+            "media": {
+                "url": "https://www.robotiksistem.com/stanford_cart.jpg",
+                "caption": "1979: The Stanford Cart — a pioneering robot achieves autonomous navigation by successfully crossing a room of obstacles without human control.",
+                "credit": "Robotik Sistem"
+            },
+            "start_date": { "year": "1979" },
+            "text": {
+                "headline": "The Stanford Cart",
+                "text": "<p>The Stanford Cart, developed in 1979, was a groundbreaking autonomous vehicle project. It used ML algorithms to navigate obstacles without human intervention, completing a 5-hour obstacle course. This inspired future research into autonomous robotics and self-driving cars.</p>"
+            }
+        },
+        {
+            "media": {
+                "url": "https://aiinasia.com/wp-content/uploads/2024/07/First-AI-winter-1024x771.png",
+                "caption": "1970s–1990s: The AI Winter — limited computing power and skepticism stall progress, though quiet research built the foundation for future breakthroughs.",
+                "credit": "AI in Asia"
+            },
+            "start_date": { "year": "1980" },
+            "end_date": { "year": "1990" },
+            "text": {
+                "headline": "The AI Winter",
+                "text": "<p>The AI Winter, spanning the late 1970s to the 1990s, was marked by reduced funding and enthusiasm. Early ML models were limited by scarce data and weak computing power. Despite skepticism, dedicated researchers laid the groundwork for later breakthroughs.</p>"
+            }
+        },
+        {
+            "media": {
+                "url": "https://idsb.tmgrup.com.tr/ly/uploads/images/2022/05/11/thumbs/800x531/204611.jpg?v=1652266901",
+                "caption": "IBM’s Deep Blue defeats Garry Kasparov — a landmark moment proving machines could outperform human experts in complex tasks.",
+                "credit": "Agence France-Presse (AFP)"
+            },
+            "start_date": { "year": "1997" },
+            "text": {
+                "headline": "Deep Blue Defeats Kasparov",
+                "text": "<p>In 1997, IBM’s Deep Blue defeated chess champion Garry Kasparov, showcasing AI’s ability to surpass human expertise. Powered by Moore’s Law, this milestone cemented AI as an evolving system capable of mastering complex cognitive tasks.</p>"
+            }
+        },
+        {
+            "media": {
+                "url": "https://cdn.clickworker.com/wp-content/uploads/2022/08/Timeline1997.webp",
+                "caption": "2002–Present: From Torch to Generative AI — breakthroughs in deep learning, computer vision, and large-scale systems expanded ML’s reach to creativity and design.",
+                "credit": "Robert Koch"
+            },
+            "start_date": { "year": "2002" },
+            "end_date": { "year": "2017" },
+            "text": {
+                "headline": "The Modern ML Era",
+                "text": "<p>The Torch Software Library in 2002 revolutionized ML development, enabling efficient model building. Breakthroughs in deep learning (2006, 2011), Google Brain (2011), DeepFace (2014), and the ImageNet Challenge (2017) showcased ML’s power. More recently, generative AI models like GPT and DALL·E expanded ML applications into creativity, design, and entertainment.</p>"
+            }
+        },
+        {
+            "media": {
+                "url": "https://cdn.educba.com/academy/wp-content/uploads/2019/10/Applications-of-Machine-Learning-2.jpg",
+                "caption": "Present Day: ML powers robotics, healthcare, and education with autonomy, early diagnosis, and adaptive learning.",
+                "credit": "Priya Pedamkar, EDUCBA"
+            },
+            "start_date": { "year": "2025" },
+            "text": {
+                "headline": "Present Day Machine Learning Applications",
+                "text": "<p>Machine learning is now widely applied across fields such as robotics, healthcare, and education. In robotics, it enables autonomous adaptation, efficient problem-solving, and innovations like warehouse automation and drone navigation. In healthcare and education, ML powers early disease detection, drug discovery, personalized treatment, adaptive learning platforms, and smart tools that support teachers and streamline administrative tasks.</p>"
+            }
+        },
+        {
+            "media": {
+                "url": "https://cdn-icons-png.flaticon.com/512/942/942748.png",
+                "caption": "APA References for the Timeline",
+                "credit": "Flaticon"
+            },
+            "start_date": { "year": "2025" },
+            "text": {
+                "headline": "References",
+                "text": "<p>Applied AI Course. (2020, April 17). <i>History of machine learning</i>. AppliedAICourse. https://www.appliedaicourse.com/blog/history-of-machine-learning/</p><p>Clickworker. (2022, August 24). <i>The history of machine learning</i>. Clickworker. https://www.clickworker.com/customer-blog/history-of-machine-learning/</p><p>Foote, K. D. (2023, September 26). <i>A brief history of machine learning</i>. Dataversity. https://www.dataversity.net/a-brief-history-of-machine-learning/</p>"
+            }
+        }
+    ]
+}
